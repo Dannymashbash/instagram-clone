@@ -1,0 +1,112 @@
+html, body {
+    margin: 0 auto;
+    padding: 0;
+    background-color: #FFFFFF;
+    font-family:'Source Sans Pro' ;
+    width: 375px;
+}
+
+/* header sections */
+header{
+    border-bottom: 1px solid #C6C6C6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#oldagram-logo{
+    width: 127px;
+    padding: 16px ;
+}
+
+#your-avatar{
+    width: 34px;
+   padding: 16px ;
+    height: 34px;
+    border-radius: 50%;
+}
+
+/* User info section */
+.user-info{
+    width: 348px;
+    padding: 16px 8px;
+    color: #000000;
+    display: flex;
+    justify-content: space-between;
+}
+
+#avatar{
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+}
+
+#user-full-name{
+    margin: 0px;
+    width: 307px;
+    height: 16px;
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    
+}
+
+#location{
+    margin: 0px;
+    width: 307px;
+    height: 15px;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;  
+}
+
+/* Post section */
+#post-image{
+    width: 375px;
+    height: 375px;
+}
+
+/* Body */
+.body{
+    width: 346px;
+    height: 78px;
+}
+
+.icons{
+    width: 105px;
+    height: 22px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 10px;
+    padding-top: 21px;
+}
+
+#heart-icon,
+#comment-icon,
+#dm-icon{
+    width: 23px;
+    height: 22px;
+}
+
+#like-count{
+    font-weight: 700px;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 0px 13px;
+}
+
+p{
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 0%; 
+    padding: 0px 13px;
+    
+}
+
+span{
+    font-weight: 700;
+}
