@@ -35,13 +35,13 @@ header{
     justify-content: space-between;
 }
 
-#avatar{
+.avatar{
     width: 34px;
     height: 34px;
     border-radius: 50%;
 }
 
-#user-full-name{
+.user-full-name{
     margin: 0px;
     width: 307px;
     height: 16px;
@@ -52,7 +52,7 @@ header{
     
 }
 
-#location{
+.location{
     margin: 0px;
     width: 307px;
     height: 15px;
@@ -63,7 +63,7 @@ header{
 }
 
 /* Post section */
-#post-image{
+.post-image{
     width: 375px;
     height: 375px;
 }
@@ -71,7 +71,7 @@ header{
 /* Body */
 .body{
     width: 346px;
-    height: 78px;
+    
 }
 
 .icons{
@@ -83,14 +83,16 @@ header{
     padding-top: 21px;
 }
 
-#heart-icon,
-#comment-icon,
-#dm-icon{
+.heart-icon,
+.comment-icon,
+.dm-icon{
     width: 23px;
     height: 22px;
 }
 
-#like-count{
+
+
+.like-count{
     font-weight: 700px;
     font-size: 13px;
     line-height: 100%;
@@ -109,4 +111,9 @@ p{
 
 span{
     font-weight: 700;
+}
+
+.border{
+    border-bottom: 1px solid #C6C6C6;
+    width: inherit;
 }
